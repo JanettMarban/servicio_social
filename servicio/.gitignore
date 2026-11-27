@@ -1,0 +1,23 @@
+# Credenciales y configuración
+config.php
+.env
+.env.*
+*.pem
+*.key
+
+# Bases de datos y respaldos
+*.sql
+*.sqlite
+*.db
+*.bak
+
+# Archivos subidos por usuarios / logs
+uploads/
+logs/
+*.log
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

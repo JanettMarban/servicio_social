@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Servicio social: registro de horas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css?v=4">
+<link rel="stylesheet" href="css/roles.css?v=4">
+</head>
+<body>
+<main>
+<header class="brand"><img src="img/uaeh.png" alt="Logo"><div><h1>Servicio social: registro de horas</h1><p class="sub" id="who"></p></div></header>
+<p class="msg" id="toast" role="status"></p>
+
+<div id="auth" class="panel" hidden>
+  <h2 id="auth-t">Iniciar sesión</h2>
+  <div id="auth-login">
+    <p class="sub">Entra con tu usuario y contraseña.</p>
+    <div class="row" style="margin-top:10px">
+      <label>Usuario<input id="lu" autocomplete="username"></label>
+      <label>Contraseña<input id="lp" type="password" autocomplete="current-password"></label>
+      <button class="btn" data-act="login">Entrar</button>
+    </div>
+    <p class="sub" style="margin-top:14px">¿Eres alumno de servicio social y no tienes cuenta? <a href="#" data-act="to-reg">Crear cuenta</a></p>
+  </div>
+  <div id="auth-reg" hidden>
+    <p class="sub">Elige un usuario (tu correo o matrícula) y una contraseña de al menos 8 caracteres. Después te pediremos tus datos.</p>
+    <div class="row" style="margin-top:10px">
+      <label>Usuario<input id="ru" autocomplete="username"></label>
+      <label>Contraseña<input id="rp" type="password" autocomplete="new-password"></label>
+      <label>Repite la contraseña<input id="rp2" type="password" autocomplete="new-password"></label>
+      <button class="btn" data-act="register">Crear cuenta</button>
+    </div>
+    <p class="sub" style="margin-top:14px"><a href="#" data-act="to-login">Ya tengo cuenta</a></p>
+  </div>
+</div>
+
+<div id="perfil" class="panel" hidden>
+  <h2>Tus datos</h2>
+  <p class="sub" id="perfil-sub"></p>
+  <div class="row" style="margin-top:10px">
+    <label style="flex-basis:100%">Nombre completo<input id="pn" autocomplete="name"></label>
+    <label>Matrícula<input id="pm"></label>
+    <label>Carrera<input id="pc"></label>
+    <label>Inicio del periodo<input type="date" id="pi"></label>
+    <label>Fin del periodo<input type="date" id="pf"></label>
+    <label>Jefe inmediato<select id="pj"></select></label>
+    <label>Horas requeridas<input type="number" id="ph" min="1" value="480"></label>
+  </div>
+  <div class="row" style="margin-top:14px">
+    <button class="btn" data-act="perfil_save">Guardar y continuar</button>
+    <button class="btn ghost" id="pcancel" data-act="perfil_cancel" hidden>Cancelar</button>
+  </div>
+</div>
+
+<div id="app" hidden></div>
+</main>
+<script src="js/app.js?v=4"></script>
+</body>
+</html>
